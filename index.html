@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TASKFLOW — Focused Task Management &amp; Productivity Workspace</title>
+    <meta
+      name="description"
+      content="Organize your day, schedule smart reminders, track focus sessions, and analyze your productivity locally with TASKFLOW."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TASKFLOW" />
+    <meta property="og:title" content="TASKFLOW — Focused Task Management &amp; Productivity Workspace" />
+    <meta
+      property="og:description"
+      content="Organize your day, schedule smart reminders, track focus sessions, and analyze your productivity locally with TASKFLOW."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TASKFLOW — Focused Task Management &amp; Productivity Workspace" />
+    <meta
+      name="twitter:description"
+      content="Organize your day, schedule smart reminders, track focus sessions, and analyze your productivity locally with TASKFLOW."
+    />
+
+    <!-- PWA & Mobile Meta -->
+    <meta name="theme-color" content="#0B0D12" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TASKFLOW" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TASKFLOW",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "All",
+        "description": "Privacy-first productivity and task management workspace with smart alarms, Pomodoro focus timer, Kanban, calendar, and analytics.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('taskflow_prefs_v1');
+          var theme = raw ? JSON.parse(raw).theme : 'system';
+          var isDark =
+            theme === 'dark' ||
+            (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-[#111827] dark:bg-[#0B0D12] dark:text-[#F3F4F6] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

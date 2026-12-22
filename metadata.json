@@ -1,0 +1,6 @@
+{
+  "name": "TASKFLOW",
+  "description": "Privacy-first productivity and task management workspace with smart alarms, Pomodoro focus timer, Kanban, calendar, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
